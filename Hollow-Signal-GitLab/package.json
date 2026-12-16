@@ -1,0 +1,16 @@
+{
+  "name": "hollow-signal",
+  "version": "0.1.0",
+  "description": "A browser-based wilderness and automation survival game",
+  "private": true,
+  "scripts": {
+    "start": "node tools/serve.cjs",
+    "test": "node --test tests/check.cjs",
+    "build": "node tools/build.cjs",
+    "test:browser": "node tests/browser.cjs",
+    "sample": "node tools/example.cjs"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

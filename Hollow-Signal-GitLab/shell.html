@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#0b181a" />
+    <title>Hollow Signal</title>
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230e1b1d'/%3E%3Cpath d='M3 26L16 4l13 22H3M16 17v10' fill='none' stroke='%23ffa34a' stroke-width='3'/%3E%3C/svg%3E"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div hidden>
+      <img id="extras" src="assets/extras.webp" alt="" /><img id="moss" src="assets/moss.webp" alt="" />
+      <img id="grove" src="assets/grove.webp" alt="" /><img
+        id="actors"
+        src="assets/actors.webp"
+        alt=""
+      /><img id="items" src="assets/items.webp" alt="" /><img id="works" src="assets/works.webp" alt="" />
+    </div>
+    <canvas id="game" aria-label="Hollow Signal playfield"></canvas>
+    <main id="home">
+      <div id="motes" aria-hidden="true"></div>
+      <div class="quick" id="quick"></div>
+      <div class="splash">
+        <h1 aria-label="Hollow Signal">
+          <span>HOLLOW</span
+          ><span
+            >SIGNAL<svg viewBox="0 0 40 75" aria-hidden="true">
+              <path
+                fill="currentColor"
+                d="M1 74V54H8V74ZM12 74V39H19V74ZM23 74V23H30V74ZM34 74V4H40V74Z"
+              /></svg
+          ></span>
+        </h1>
+        <nav id="splashNav"></nav>
+      </div>
+      <footer>
+        <span>V 0.1.0 <i></i> SINGLE PLAYER</span
+        ><span id="frequency">◈ &nbsp; 67° 14′ N &nbsp; 149° 38′ W</span>
+      </footer>
+    </main>
+    <div id="hud" hidden>
+      <div id="meters" class="plate"></div>
+      <div id="compass"></div>
+      <div id="info" class="plate"></div>
+      <div id="task" class="plate"></div>
+      <div id="actions"></div>
+      <div id="prompt"></div>
+      <div id="bar"></div>
+      <div id="hover" hidden></div>
+    </div>
+    <section id="overlay" hidden></section>
+    <div id="alerts" role="status"></div>
+    <input type="file" accept=".json,application/json" id="file" hidden />
+    <script src="src/world.js"></script>
+    <script src="src/catalog.js"></script>
+    <script src="src/factory.js"></script>
+    <script src="src/game.js"></script>
+    <script src="src/render.js"></script>
+    <script src="src/audio.js"></script>
+    <script src="src/interface.js"></script>
+    <script src="src/example.js"></script>
+    <script src="src/main.js"></script>
+  </body>
+</html>
